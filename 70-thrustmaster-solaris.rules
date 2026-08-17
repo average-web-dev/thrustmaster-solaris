@@ -1,0 +1,5 @@
+# Thrustmaster Solaris Base — LED control via libusb (vendor interface MI_01)
+# Station 1: 044f:0422   Station 2: 044f:042a
+# uaccess grants the locally logged-in user an ACL; plugdev is the fallback.
+SUBSYSTEM=="usb", ATTR{idVendor}=="044f", ATTR{idProduct}=="0422", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="044f", ATTR{idProduct}=="042a", MODE="0660", GROUP="plugdev", TAG+="uaccess"

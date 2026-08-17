@@ -1,0 +1,60 @@
+{
+  "name": "thrustmaster-solaris",
+  "version": "1.0.0",
+  "description": "LED control and joystick input for the Thrustmaster Solaris Base, over libusb",
+  "keywords": [
+    "thrustmaster",
+    "solaris",
+    "joystick",
+    "hotas",
+    "flightstick",
+    "led",
+    "rgb",
+    "usb",
+    "libusb",
+    "hidraw",
+    "linux",
+    "reverse-engineering"
+  ],
+  "license": "MIT",
+  "author": "Leon Strauß",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/average-web-dev/thrustmaster-solaris.git"
+  },
+  "bugs": {
+    "url": "https://github.com/average-web-dev/thrustmaster-solaris/issues"
+  },
+  "homepage": "https://github.com/average-web-dev/thrustmaster-solaris#readme",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "70-thrustmaster-solaris.rules",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p examples",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "usb": "^3.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.2.0",
+    "eslint": "^10.8.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.67.0"
+  }
+}
