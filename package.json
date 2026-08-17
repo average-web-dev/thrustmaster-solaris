@@ -1,6 +1,6 @@
 {
   "name": "thrustmaster-solaris",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "LED control and joystick input for the Thrustmaster Solaris Base, over libusb",
   "keywords": [
     "thrustmaster",
